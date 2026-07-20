@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angelo Miguel A. Orfano — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TITLE BAR -->
+<div class="titlebar">
+  <div class="tb-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+  <div class="tb-title">orfano-portfolio — Visual Studio Code</div>
+  <div class="tb-clock" id="clock">00:00:00</div>
+</div>
+
+<div class="app">
+
+  <!-- ACTIVITY BAR -->
+  <div class="activitybar">
+    <div class="ab-icon active" title="Explorer">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M3 4h6l2 2h10v14H3V4z"/></svg>
+    </div>
+    <div class="ab-icon" title="Search">
+      <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" stroke-width="2"/></svg>
+    </div>
+    <div class="ab-icon" title="Git">
+      <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="6" cy="6" r="2.4" fill="currentColor"/><circle cx="6" cy="18" r="2.4" fill="currentColor"/><circle cx="18" cy="9" r="2.4" fill="currentColor"/><path d="M6 8.4V15.6M6 6h6a4 4 0 0 1 4 4v-1" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    </div>
+    <div class="ab-icon" title="Run">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M6 4l14 8-14 8V4z"/></svg>
+    </div>
+  </div>
+
+  <!-- SIDEBAR / EXPLORER -->
+  <div class="sidebar">
+    <div class="sb-header">EXPLORER</div>
+    <div class="sb-avatar-row">
+      <img src="assets/profile.jpg" alt="Angelo Miguel A. Orfano" class="sb-avatar">
+      <div>
+        <div class="sb-avatar-name">Angelo Orfano</div>
+        <div class="sb-avatar-role">BS IT Student</div>
+      </div>
+    </div>
+    <div class="sb-folder">
+      <span class="chev">▾</span> ANGELO-PORTFOLIO
+    </div>
+    <ul class="sb-files" id="fileList">
+      <li class="sb-file active" data-target="home"><span class="ficon js">JS</span> home.js</li>
+      <li class="sb-file" data-target="about"><span class="ficon json">{ }</span> about.json</li>
+      <li class="sb-file" data-target="education"><span class="ficon md">MD</span> education.md</li>
+      <li class="sb-file" data-target="projects"><span class="ficon jsx">TSX</span> projects.tsx</li>
+      <li class="sb-file" data-target="certificates"><span class="ficon yml">YML</span> certificates.yml</li>
+      <li class="sb-file" data-target="contact"><span class="ficon sh">SH</span> contact.sh</li>
+    </ul>
+
+    <div class="sb-header sb-header-2">STATUS</div>
+    <div class="sb-status">
+      <div class="status-row"><span class="s-key">student</span><span class="s-val">true</span></div>
+      <div class="status-row"><span class="s-key">course</span><span class="s-val">"BS IT"</span></div>
+      <div class="status-row"><span class="s-key">availability</span><span class="s-val ok">"open to opportunities"</span></div>
+    </div>
+  </div>
+
+  <!-- EDITOR AREA -->
+  <div class="editor">
+    <!-- TABS -->
+    <div class="tabs" id="tabs">
+      <div class="tab active" data-target="home"><span class="ficon js">JS</span>home.js<span class="tab-close">×</span></div>
+      <div class="tab" data-target="about"><span class="ficon json">{ }</span>about.json<span class="tab-close">×</span></div>
+      <div class="tab" data-target="education"><span class="ficon md">MD</span>education.md<span class="tab-close">×</span></div>
+      <div class="tab" data-target="projects"><span class="ficon jsx">TSX</span>projects.tsx<span class="tab-close">×</span></div>
+      <div class="tab" data-target="certificates"><span class="ficon yml">YML</span>certificates.yml<span class="tab-close">×</span></div>
+      <div class="tab" data-target="contact"><span class="ficon sh">SH</span>contact.sh<span class="tab-close">×</span></div>
+    </div>
+
+    <div class="breadcrumb" id="breadcrumb">ANGELO-PORTFOLIO &gt; home.js</div>
+
+    <!-- PANELS -->
+    <div class="panel-wrap">
+
+      <!-- HOME -->
+      <section class="panel active" id="home">
+        <div class="gutter">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span>
+        </div>
+        <div class="code">
+          <div class="hero">
+            <p class="code-line"><span class="kw">import</span> <span class="var">Angelo</span> <span class="kw">from</span> <span class="str">"./life"</span>;</p>
+            <p class="code-line">&nbsp;</p>
+
+            <div class="hero-flex">
+              <div class="hero-photo-frame">
+                <div class="mock-bar"><span class="mock-dot r"></span><span class="mock-dot y"></span><span class="mock-dot g"></span><span class="terminal-title">profile.jpg</span></div>
+                <img src="assets/profile.jpg" alt="Angelo Miguel A. Orfano" class="hero-photo">
+              </div>
+
+              <div class="hero-text">
+                <h1 class="hero-title">Hi, I'm <span class="highlight" id="typedName"></span><span class="cursor">▌</span></h1>
+                <p class="hero-sub">welcome to my portfolio. Take a look around and see what I've been working on.</p>
+                <p class="hero-quote">"Good things happen when you keep showing up."</p>
+                <div class="hero-btns">
+                  <button class="btn primary" data-goto="projects">▶ Run Projects</button>
+                  <button class="btn ghost" data-goto="contact">$ Contact Me</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="panel" id="about">
+        <div class="gutter">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+        </div>
+        <div class="code">
+          <h2 class="section-title">// Personal Portfolio</h2>
+          <div class="json-block">
+            <p><span class="brace">{</span></p>
+            <p class="indent"><span class="key">"fullName"</span>: <span class="str">"ANGELO MIGUEL A. ORFANO"</span>,</p>
+            <p class="indent"><span class="key">"age"</span>: <span class="num">19</span>,</p>
+            <p class="indent"><span class="key">"address"</span>: <span class="str">"Lingig Poblacion"</span>,</p>
+            <p class="indent"><span class="key">"course"</span>: <span class="str">"BS Information Technology"</span></p>
+            <p><span class="brace">}</span></p>
+          </div>
+          <p class="bio-text">My name is Angelo Miguel Orfano, a hard-working IT student at De La Salle John Bosco College. I have a strong interest in technology and enjoy learning how software and systems work to solve real-world problems. I'm committed to growing my skills in programming and web development, and I always look for new opportunities to learn. I strive to bring dedication and curiosity into everything I do.</p>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="panel" id="education">
+        <div class="gutter">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+        </div>
+        <div class="code">
+          <h2 class="section-title"># Educational Background</h2>
+          <div class="git-log">
+
+            <div class="commit">
+              <div class="commit-dot"></div>
+              <div class="commit-body">
+                <div class="commit-msg">Lingig Central Elementary School</div>
+                <div class="commit-meta">commit <span class="hash">a1b2c3d</span> — stage: elementary</div>
+              </div>
+            </div>
+
+            <div class="commit">
+              <div class="commit-dot"></div>
+              <div class="commit-body">
+                <div class="commit-msg">Lingig National High School</div>
+                <div class="commit-meta">commit <span class="hash">e4f5a6b</span> — stage: junior high</div>
+              </div>
+            </div>
+
+            <div class="commit">
+              <div class="commit-dot"></div>
+              <div class="commit-body">
+                <div class="commit-msg">Lingig Senior High School</div>
+                <div class="commit-meta">commit <span class="hash">c7d8e9f</span> — stage: senior high</div>
+              </div>
+            </div>
+
+            <div class="commit current">
+              <div class="commit-dot head"></div>
+              <div class="commit-body">
+                <div class="commit-msg">De La Salle John Bosco College <span class="head-badge">HEAD</span></div>
+                <div class="commit-meta">commit <span class="hash">f0a1b2c</span> — stage: college, BS IT (in progress)</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="panel" id="projects">
+        <div class="gutter">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+        </div>
+        <div class="code">
+          <h2 class="section-title">&lt;Projects /&gt;</h2>
+          <div class="project-grid">
+
+            <div class="project-card">
+              <div class="mock-screen">
+                <div class="mock-bar"><span class="mock-dot r"></span><span class="mock-dot y"></span><span class="mock-dot g"></span></div>
+                <svg class="mock-art" viewBox="0 0 200 110">
+                  <rect x="8" y="10" width="55" height="90" rx="4" fill="#1f2733"/>
+                  <rect x="16" y="20" width="39" height="6" rx="2" fill="#3fb950"/>
+                  <rect x="16" y="34" width="39" height="6" rx="2" fill="#58a6ff"/>
+                  <rect x="16" y="48" width="39" height="6" rx="2" fill="#8b949e"/>
+                  <rect x="72" y="10" width="120" height="42" rx="4" fill="#1f2733"/>
+                  <rect x="80" y="18" width="30" height="10" rx="2" fill="#2dd4bf"/>
+                  <rect x="115" y="18" width="30" height="10" rx="2" fill="#2dd4bf"/>
+                  <rect x="150" y="18" width="34" height="10" rx="2" fill="#2dd4bf"/>
+                  <rect x="72" y="60" width="120" height="40" rx="4" fill="#1f2733"/>
+                  <rect x="80" y="68" width="104" height="6" rx="2" fill="#f0883e"/>
+                  <rect x="80" y="80" width="70" height="6" rx="2" fill="#8b949e"/>
+                </svg>
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h3>Student Attendance Monitoring System</h3>
+                  <span class="status completed">Completed</span>
+                </div>
+                <p>A web-based system that allows teachers to record and monitor student attendance digitally, generate reports, and reduce manual paperwork.</p>
+                <div class="tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="mock-screen">
+                <div class="mock-bar"><span class="mock-dot r"></span><span class="mock-dot y"></span><span class="mock-dot g"></span></div>
+                <svg class="mock-art" viewBox="0 0 200 110">
+                  <rect x="8" y="10" width="184" height="18" rx="3" fill="#1f2733"/>
+                  <rect x="14" y="15" width="60" height="8" rx="2" fill="#f0883e"/>
+                  <rect x="8" y="34" width="88" height="66" rx="4" fill="#1f2733"/>
+                  <rect x="14" y="40" width="76" height="8" rx="2" fill="#58a6ff"/>
+                  <rect x="14" y="54" width="76" height="8" rx="2" fill="#8b949e"/>
+                  <rect x="14" y="68" width="76" height="8" rx="2" fill="#8b949e"/>
+                  <rect x="14" y="82" width="50" height="8" rx="2" fill="#3fb950"/>
+                  <rect x="104" y="34" width="88" height="66" rx="4" fill="#1f2733"/>
+                  <circle cx="148" cy="60" r="20" fill="none" stroke="#2dd4bf" stroke-width="6"/>
+                  <circle cx="148" cy="60" r="20" fill="none" stroke="#3fb950" stroke-width="6" stroke-dasharray="80 126"/>
+                </svg>
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h3>Simple Inventory Management System</h3>
+                  <span class="status ongoing">Ongoing</span>
+                </div>
+                <p>A desktop application designed to help small businesses track stock levels, sales, and restocking needs in real time.</p>
+                <div class="tags">
+                  <span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">NetBeans</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATES -->
+      <section class="panel" id="certificates">
+        <div class="gutter">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span>
+        </div>
+        <div class="code">
+          <h2 class="section-title"># Certificates &amp; Achievements</h2>
+
+          <div class="cert-group">
+            <h3 class="cert-cat">trainings_attended:</h3>
+            <div class="cert-list">
+              <div class="cert-item"><span class="cert-icon">🎓</span><div><strong>Basic Web Development Bootcamp</strong><br><span class="muted">De La Salle John Bosco College, 2025</span></div></div>
+              <div class="cert-item"><span class="cert-icon">🔐</span><div><strong>Introduction to Networking and Cybersecurity Seminar</strong><br><span class="muted">School IT Department, 2025</span></div></div>
+            </div>
+          </div>
+
+          <div class="cert-group">
+            <h3 class="cert-cat">seminars_and_workshops:</h3>
+            <div class="cert-list">
+              <div class="cert-item"><span class="cert-icon">🗣️</span><div><strong>IT Career Orientation Seminar</strong><br><span class="muted">Guest Speaker Series, 2024</span></div></div>
+              <div class="cert-item"><span class="cert-icon">💻</span><div><strong>Hands-on Workshop: Building Responsive Websites</strong><br><span class="muted">School Tech Club, 2025</span></div></div>
+            </div>
+          </div>
+
+          <div class="cert-group">
+            <h3 class="cert-cat">certificates_earned:</h3>
+            <div class="cert-list">
+              <div class="cert-item"><span class="cert-icon">📜</span><div><strong>HTML, CSS &amp; JavaScript Fundamentals</strong><br><span class="muted">Certificate of Completion — Online Course Platform</span></div></div>
+              <div class="cert-item"><span class="cert-icon">🏅</span><div><strong>School IT Week Coding Challenge</strong><br><span class="muted">Certificate of Participation</span></div></div>
+            </div>
+          </div>
+
+          <div class="cert-group">
+            <h3 class="cert-cat">academic_awards:</h3>
+            <div class="cert-list">
+              <div class="cert-item"><span class="cert-icon">⭐</span><div><strong>Dean's Lister</strong><br><span class="muted">De La Salle John Bosco College, 1st Semester</span></div></div>
+              <div class="cert-item"><span class="cert-icon">🏆</span><div><strong>Best in Capstone Project Proposal</strong><br><span class="muted">IT Department Recognition</span></div></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="panel" id="contact">
+        <div class="gutter">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+        </div>
+        <div class="code">
+          <h2 class="section-title">$ Contact Me</h2>
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="mock-dot r"></span><span class="mock-dot y"></span><span class="mock-dot g"></span>
+              <span class="terminal-title">bash — contact.sh</span>
+            </div>
+            <div class="terminal-body" id="terminalBody"></div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <label>name<input type="text" name="name" placeholder="your name" required></label>
+            <label>email<input type="email" name="email" placeholder="your@email.com" required></label>
+            <label>message<textarea name="message" rows="3" placeholder="type your message..." required></textarea></label>
+            <button type="submit" class="btn primary">./send_message.sh</button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- STATUS BAR -->
+    <div class="statusbar">
+      <span class="sb-item sb-branch">⎇ main</span>
+      <span class="sb-item">✔ no problems</span>
+      <span class="sb-spacer"></span>
+      <span class="sb-item" id="activeFileLabel">home.js</span>
+      <span class="sb-item">UTF-8</span>
+      <span class="sb-item">Ln 1, Col 1</span>
+      <span class="sb-item">BS Information Technology</span>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
